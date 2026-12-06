@@ -2,6 +2,7 @@
 
 A front-facing cartoon puppy: big golden head, floppy ears, oversized glossy
 eyes, a pink tongue out, blush cheeks, and a red collar with a gold tag.
+The face is kept huge in frame so the charm reads at thumbnail size.
 Pure Python standard library only (math, os, struct, zlib); no network, no
 extra files. Writes a single 800x800 PNG to /output/entry.png.
 """
